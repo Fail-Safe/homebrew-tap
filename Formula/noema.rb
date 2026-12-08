@@ -1,26 +1,26 @@
 class Noema < Formula
   desc "The intentional memory layer for your AI agents"
   homepage "https://github.com/Fail-Safe/Noema"
-  version "0.24.2"
+  version "0.24.3"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/Fail-Safe/Noema/releases/download/v0.24.2/noema_0.24.2_darwin_arm64.tar.gz"
-      sha256 "21256be321e8ab9a82f3aa5179e66bda5172aaf2fc81540b611b55d7886abde6"
+      url "https://github.com/Fail-Safe/Noema/releases/download/v0.24.3/noema_0.24.3_darwin_arm64.tar.gz"
+      sha256 "321413202117984536efc210aca8bc6acdff901e7886a531a54288b7d416bf0a"
     else
-      url "https://github.com/Fail-Safe/Noema/releases/download/v0.24.2/noema_0.24.2_darwin_amd64.tar.gz"
-      sha256 "c69711935c7ce81d0eab691c3415ce2b5ec288a6e7095b644a5b3f55f28daf55"
+      url "https://github.com/Fail-Safe/Noema/releases/download/v0.24.3/noema_0.24.3_darwin_amd64.tar.gz"
+      sha256 "c89bce03544974ab1617e8c5478f570ef3618446e3bcac8613256d6005156261"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/Fail-Safe/Noema/releases/download/v0.24.2/noema_0.24.2_linux_arm64.tar.gz"
-      sha256 "b3fc4bad9dc72bb62f79c2c0f3bdab79a7640baca554701e8e97bb7d1620821d"
+      url "https://github.com/Fail-Safe/Noema/releases/download/v0.24.3/noema_0.24.3_linux_arm64.tar.gz"
+      sha256 "42230792a360d684c13a654efe37dbf0401b5eaf194ec1e5932b30aa68abaa33"
     else
-      url "https://github.com/Fail-Safe/Noema/releases/download/v0.24.2/noema_0.24.2_linux_amd64.tar.gz"
-      sha256 "d7d3be67b516df0d50153bec804c053877dce74f1097d1d673e2e99c74d9ded3"
+      url "https://github.com/Fail-Safe/Noema/releases/download/v0.24.3/noema_0.24.3_linux_amd64.tar.gz"
+      sha256 "b333c0d37c692857ecd4ef0a35391baf62317459bd9b4faf6df01a140b6a88fd"
     end
   end
 
